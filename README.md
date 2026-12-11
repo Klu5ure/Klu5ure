@@ -14,6 +14,7 @@
 |---|---|---|
 | [computercraft-live-mcp](https://github.com/slashracer5/computercraft-live-mcp) | 修复中继生成的游戏内连接地址，让其他机器上的客户端能连上中继 | 已合并 |
 | [Narwhals](https://github.com/narwhals-dev/narwhals) | 让 `str.split` 按字面匹配特殊分隔符 | 已合并 |
+| [Ruff](https://github.com/astral-sh/ruff) | 修复 `ty` 把 `functools.partial` 中覆盖预填关键字后匹配到其他重载的合法调用误报为类型错误（[#30563](https://github.com/astral-sh/ruff/pull/30563)） | 待审阅 |
 | [Reflex](https://github.com/reflex-dev/reflex) | 澄清 `reflex run` 和 `reflex export` 如何用 `--env` 设置运行模式 | 已合并 |
 | [Claude-Guardian](https://github.com/DUNHKpcc/Claude-Guardian) | 提交 README 错字修正，主线已修复同一问题 | 已关闭 · 未合并 |
 | [wvp-GB28181-pro](https://github.com/648540858/wvp-GB28181-pro) | 修复数据库查询问题<br>修正 RTMP 推流地址示例<br>修正文档中的错别字和标点 | 已合并 |

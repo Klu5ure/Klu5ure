@@ -17,12 +17,6 @@
 | [ComputerCraft Live MCP](https://github.com/slashracer5/computercraft-live-mcp) | 监听所有网卡时，用可访问的 IP 生成中继连接地址 | 🟣 [#40](https://github.com/slashracer5/computercraft-live-mcp/pull/40) |
 | [Touhou Star Salvation](https://github.com/Jasonlmx/Touhou-Star-Salvation) | 缓存游戏资源，减少重复读盘造成的卡顿 | 🟢 [#1](https://github.com/Jasonlmx/Touhou-Star-Salvation/pull/1) |
 | [wvp-GB28181-pro](https://github.com/648540858/wvp-GB28181-pro) | 修正设备通道查询中的 SQL 字段名 | 🟣 [#1652](https://github.com/648540858/wvp-GB28181-pro/pull/1652) |
-
-<details>
-<summary>More contributions</summary>
-
-| Project | Contribution | PR |
-| :--- | :--- | :---: |
 | [Reflex](https://github.com/reflex-dev/reflex) | 说明如何用 `--env` 切换运行和导出模式 | 🟣 [#7712](https://github.com/reflex-dev/reflex/pull/7712) |
 | [Claude-Guardian](https://github.com/Claude-Guardian/Claude-Guardian) | 修正 README 中的错别字 | 🔴 [#18](https://github.com/Claude-Guardian/Claude-Guardian/pull/18) |
 | [wvp-GB28181-pro](https://github.com/648540858/wvp-GB28181-pro) | 修正 RTMP 推流地址示例和文档笔误 | 🟣 [#2205](https://github.com/648540858/wvp-GB28181-pro/pull/2205)<br>🟣 [#2206](https://github.com/648540858/wvp-GB28181-pro/pull/2206) |
@@ -31,9 +25,6 @@
 | [MaiBot](https://github.com/Mai-with-u/MaiBot) | 修复 Windows 下表情包保存路径的拼接问题 | 🟣 [#326](https://github.com/Mai-with-u/MaiBot/pull/326) |
 | [ytlabel](https://github.com/yuturuishi/ytlabel) | 用 `os.path.join` 拼接训练目录路径，兼容 Windows | 🟣 [#7](https://github.com/yuturuishi/ytlabel/pull/7) |
 | [MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | 补回文档中误删的字，修正错别字 | 🟣 [#224](https://github.com/NanmiCoder/MediaCrawler/pull/224)<br>🟣 [#217](https://github.com/NanmiCoder/MediaCrawler/pull/217) |
-
-</details>
-
 
 ![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Klu5ure&theme=github)
 

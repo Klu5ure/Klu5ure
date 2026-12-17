@@ -10,23 +10,32 @@
 
 ### Open Source Contributions
 
-| Project | Contribution | PR |
-| :--- | :--- | :---: |
-| [ani-cli](https://github.com/pystardust/ani-cli) | 仅在 FFmpeg 支持时传入 `extension_picky` 参数，避免旧版本报错 | 🟣 [#2033](https://github.com/pystardust/ani-cli/pull/2033) |
-| [Ruff](https://github.com/astral-sh/ruff) | 修复 `ty` 在覆盖 `functools.partial` 预设关键字参数时的重载误判 | 🟢 [#30563](https://github.com/astral-sh/ruff/pull/30563) |
-| [Narwhals](https://github.com/narwhals-dev/narwhals) | 统一多个后端的 `str.split` 行为，按字面匹配 `.` 等分隔符 | 🟣 [#4124](https://github.com/narwhals-dev/narwhals/pull/4124) |
-| [ComputerCraft Live MCP](https://github.com/slashracer5/computercraft-live-mcp) | 监听所有网卡时，用可访问的 IP 生成中继连接地址 | 🟣 [#40](https://github.com/slashracer5/computercraft-live-mcp/pull/40) |
-| [Touhou Star Salvation](https://github.com/Jasonlmx/Touhou-Star-Salvation) | 缓存游戏资源，减少重复读盘造成的卡顿 | 🟢 [#1](https://github.com/Jasonlmx/Touhou-Star-Salvation/pull/1) |
-| [wvp-GB28181-pro](https://github.com/648540858/wvp-GB28181-pro) | 修正设备通道查询中的 SQL 字段名 | 🟣 [#1652](https://github.com/648540858/wvp-GB28181-pro/pull/1652) |
-| [wvp-GB28181-pro](https://github.com/648540858/wvp-GB28181-pro) | 修正媒体服务器状态管理类名和文档文件名中的拼写错误 | 🟣 [#1653](https://github.com/648540858/wvp-GB28181-pro/pull/1653) |
-| [Reflex](https://github.com/reflex-dev/reflex) | 说明如何用 `--env` 切换运行和导出模式 | 🟣 [#7712](https://github.com/reflex-dev/reflex/pull/7712) |
-| [Claude-Guardian](https://github.com/Claude-Guardian/Claude-Guardian) | 修正 README 中的错别字 | 🔴 [#18](https://github.com/Claude-Guardian/Claude-Guardian/pull/18) |
-| [wvp-GB28181-pro](https://github.com/648540858/wvp-GB28181-pro) | 修正 RTMP 推流地址示例和文档笔误 | 🟣 [#2205](https://github.com/648540858/wvp-GB28181-pro/pull/2205)<br>🟣 [#2206](https://github.com/648540858/wvp-GB28181-pro/pull/2206) |
-| [ddia](https://github.com/Vonng/ddia) | 修正 README 中的翻译进度说明 | 🔴 [#409](https://github.com/Vonng/ddia/pull/409) |
-| [ZLMediaKit](https://github.com/ZLMediaKit/ZLMediaKit) | 修复 RTSP 会话和推流端因 RTP 包指针为空导致的崩溃 | 🔴 [#4582](https://github.com/ZLMediaKit/ZLMediaKit/pull/4582) |
-| [MaiBot](https://github.com/Mai-with-u/MaiBot) | 修复 Windows 下表情包保存路径的拼接问题 | 🟣 [#326](https://github.com/Mai-with-u/MaiBot/pull/326) |
-| [ytlabel](https://github.com/yuturuishi/ytlabel) | 用 `os.path.join` 拼接训练目录路径，兼容 Windows | 🟣 [#7](https://github.com/yuturuishi/ytlabel/pull/7) |
-| [MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | 补回文档中误删的字，修正错别字 | 🟣 [#224](https://github.com/NanmiCoder/MediaCrawler/pull/224)<br>🟣 [#217](https://github.com/NanmiCoder/MediaCrawler/pull/217) |
+🟣 已合并　🟢 进行中　🔴 已关闭，未合并
+
+- 🟢 **[Ruff #30563](https://github.com/astral-sh/ruff/pull/30563)**　给 `ty` 提了个修复，解决覆盖 `functools.partial` 预设关键字参数时的类型误报。
+- 🟣 **[Narwhals #4124](https://github.com/narwhals-dev/narwhals/pull/4124)**　修复了部分后端把 `str.split(".")` 里的句点当作正则表达式处理的问题。
+- 🟣 **[MaiBot #326](https://github.com/Mai-with-u/MaiBot/pull/326)**　让麦麦在 Windows 上也能正确保存表情包。
+- 🟣 **[ani cli #2033](https://github.com/pystardust/ani-cli/pull/2033)**　用旧版 FFmpeg 看动画时，跳过它不认识的 `extension_picky` 参数。
+- 🟣 **[ComputerCraft Live MCP #40](https://github.com/slashracer5/computercraft-live-mcp/pull/40)**　给 Minecraft 里的电脑生成连接命令时，用中继服务器的实际 IP 替换 `0.0.0.0`。
+- 🟢 **[Touhou Star Salvation #1](https://github.com/Jasonlmx/Touhou-Star-Salvation/pull/1)**　给一款东方同人弹幕游戏加了资源缓存，减少重复读盘引起的卡顿。
+- 🟣 **[Reflex #7712](https://github.com/reflex-dev/reflex/pull/7712)**　在文档里补上了运行和导出应用时怎么用 `--env` 切换环境。
+- 🔴 **[ZLMediaKit #4582](https://github.com/ZLMediaKit/ZLMediaKit/pull/4582)**　提交了一个补丁，处理 RTSP 会话和推流端因 RTP 包指针为空而崩溃的问题。
+- 🟣 **[ytlabel #7](https://github.com/yuturuishi/ytlabel/pull/7)**　用 `os.path.join` 拼接训练目录的路径，兼容 Windows。
+- 🟢 **[ytlabel #8](https://github.com/yuturuishi/ytlabel/pull/8)**　把模型权重文件 `train/weights/best.pt` 的路径也改成了逐段拼接。
+- 🔴 **[MaiBot #272](https://github.com/Mai-with-u/MaiBot/pull/272)**　提议把散落在代码里的 `print` 换成项目统一的日志输出。
+- 🔴 **[WVP #1630](https://github.com/648540858/wvp-GB28181-pro/pull/1630)** · 🔴 **[#1642](https://github.com/648540858/wvp-GB28181-pro/pull/1642)** · 🟣 **[#1652](https://github.com/648540858/wvp-GB28181-pro/pull/1652)**　修正了设备通道查询里的 SQL 字段名。前两次 PR 关了，第三次合并了。
+- 🟣 **[WVP #2205](https://github.com/648540858/wvp-GB28181-pro/pull/2205)**　改正了文档里的 RTMP 推流地址示例。
+
+<details>
+<summary>以及一些错别字</summary>
+
+- 🟣 **[WVP #1653](https://github.com/648540858/wvp-GB28181-pro/pull/1653)**　改了两处拼写，类名和文档文件名里的 `manager` 都漏了一个 a。
+- 🟣 **[MediaCrawler #217](https://github.com/NanmiCoder/MediaCrawler/pull/217)** · 🟣 **[#224](https://github.com/NanmiCoder/MediaCrawler/pull/224)**　改了一个错别字，又把文档里误删的字补了回来。
+- 🔴 **[DDIA #409](https://github.com/Vonng/ddia/pull/409)**　指出了中文版 README 里一处关于翻译进度的笔误。
+- 🔴 **[Claude-Guardian #18](https://github.com/Claude-Guardian/Claude-Guardian/pull/18)**　在 README 里找到一个错别字，提了个 PR。
+- 🟣 **[WVP #2206](https://github.com/648540858/wvp-GB28181-pro/pull/2206)**　改了几处错别字和标点。
+
+</details>
 
 ![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Klu5ure&theme=github)
 

@@ -12,6 +12,7 @@
 
 | Project | Contribution | PR |
 | :--- | :--- | :---: |
+| [ani-cli](https://github.com/pystardust/ani-cli) | 仅在 FFmpeg 支持时传入 `extension_picky` 参数，避免旧版本报错 | 🟣 [#2033](https://github.com/pystardust/ani-cli/pull/2033) |
 | [Ruff](https://github.com/astral-sh/ruff) | 修复 `ty` 在覆盖 `functools.partial` 预设关键字参数时的重载误判 | 🟢 [#30563](https://github.com/astral-sh/ruff/pull/30563) |
 | [Narwhals](https://github.com/narwhals-dev/narwhals) | 统一多个后端的 `str.split` 行为，按字面匹配 `.` 等分隔符 | 🟣 [#4124](https://github.com/narwhals-dev/narwhals/pull/4124) |
 | [ComputerCraft Live MCP](https://github.com/slashracer5/computercraft-live-mcp) | 监听所有网卡时，用可访问的 IP 生成中继连接地址 | 🟣 [#40](https://github.com/slashracer5/computercraft-live-mcp/pull/40) |
